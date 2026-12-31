@@ -18,5 +18,6 @@
     <ClCompile Include="tictactoe.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="LICENSE" />
   </ItemGroup>
 </Project>
